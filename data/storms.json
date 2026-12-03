@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-03T14:40:20Z",
+  "generated": "2026-12-03T14:50:17Z",
   "source": "JTWC — Joint Typhoon Warning Center",
   "source_url": "https://www.metoc.navy.mil/jtwc/rss/jtwc.rss",
   "api_version": "3.0",
-  "storm_count": 1,
+  "storm_count": 2,
   "storms": [
     {
       "id": "SH0527",
@@ -312,6 +312,178 @@
               "NW": 80
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "SH0627",
+      "basin": "SH",
+      "basin_name": "Southern Hemisphere",
+      "number": 6,
+      "year": 2026,
+      "name": "Six",
+      "advisory_time": "2026-12-03T12:00:00Z",
+      "is_final_warning": false,
+      "current": {
+        "tau": 0,
+        "lat": -10.2,
+        "lon": 175.4,
+        "wind_kt": 35,
+        "wind_mph": 40,
+        "wind_kmh": 65,
+        "pressure_mb": 0,
+        "classification": "TS",
+        "classification_label": "Tropical Storm",
+        "intensity_code": "TS",
+        "intensity_color": "#00d4ff",
+        "datetime": "2026-12-03T12:00:00Z",
+        "wind_radii_nm": {
+          "034": {
+            "NE": 0,
+            "SE": 60,
+            "SW": 55,
+            "NW": 45
+          }
+        }
+      },
+      "forecast": [
+        {
+          "tau": 0,
+          "lat": -10.2,
+          "lon": 175.4,
+          "wind_kt": 35,
+          "wind_mph": 40,
+          "wind_kmh": 65,
+          "pressure_mb": 0,
+          "classification": "TS",
+          "classification_label": "Tropical Storm",
+          "intensity_code": "TS",
+          "intensity_color": "#00d4ff",
+          "datetime": "2026-12-03T12:00:00Z",
+          "wind_radii_nm": {
+            "034": {
+              "NE": 0,
+              "SE": 60,
+              "SW": 55,
+              "NW": 45
+            }
+          }
+        },
+        {
+          "tau": 12,
+          "lat": -10.9,
+          "lon": 173.6,
+          "wind_kt": 40,
+          "wind_mph": 46,
+          "wind_kmh": 74,
+          "pressure_mb": 0,
+          "classification": "TS",
+          "classification_label": "Tropical Storm",
+          "intensity_code": "TS",
+          "intensity_color": "#00d4ff",
+          "datetime": "2026-12-04T00:00:00Z",
+          "wind_radii_nm": {
+            "034": {
+              "NE": 30,
+              "SE": 75,
+              "SW": 65,
+              "NW": 60
+            }
+          }
+        },
+        {
+          "tau": 24,
+          "lat": -11.2,
+          "lon": 171.8,
+          "wind_kt": 40,
+          "wind_mph": 46,
+          "wind_kmh": 74,
+          "pressure_mb": 0,
+          "classification": "TS",
+          "classification_label": "Tropical Storm",
+          "intensity_code": "TS",
+          "intensity_color": "#00d4ff",
+          "datetime": "2026-12-04T12:00:00Z",
+          "wind_radii_nm": {
+            "034": {
+              "NE": 30,
+              "SE": 75,
+              "SW": 65,
+              "NW": 55
+            }
+          }
+        },
+        {
+          "tau": 36,
+          "lat": -11.4,
+          "lon": 169.9,
+          "wind_kt": 35,
+          "wind_mph": 40,
+          "wind_kmh": 65,
+          "pressure_mb": 0,
+          "classification": "TS",
+          "classification_label": "Tropical Storm",
+          "intensity_code": "TS",
+          "intensity_color": "#00d4ff",
+          "datetime": "2026-12-05T00:00:00Z",
+          "wind_radii_nm": {
+            "034": {
+              "NE": 30,
+              "SE": 60,
+              "SW": 60,
+              "NW": 45
+            }
+          }
+        },
+        {
+          "tau": 48,
+          "lat": -11.8,
+          "lon": 168.4,
+          "wind_kt": 35,
+          "wind_mph": 40,
+          "wind_kmh": 65,
+          "pressure_mb": 0,
+          "classification": "TS",
+          "classification_label": "Tropical Storm",
+          "intensity_code": "TS",
+          "intensity_color": "#00d4ff",
+          "datetime": "2026-12-05T12:00:00Z",
+          "wind_radii_nm": {
+            "034": {
+              "NE": 25,
+              "SE": 55,
+              "SW": 55,
+              "NW": 45
+            }
+          }
+        },
+        {
+          "tau": 60,
+          "lat": -12.1,
+          "lon": 167.3,
+          "wind_kt": 30,
+          "wind_mph": 35,
+          "wind_kmh": 56,
+          "pressure_mb": 0,
+          "classification": "TD",
+          "classification_label": "Tropical Depression",
+          "intensity_code": "TD",
+          "intensity_color": "#7ec8e3",
+          "datetime": "2026-12-06T00:00:00Z"
+        },
+        {
+          "tau": 72,
+          "lat": -12.4,
+          "lon": 166.4,
+          "wind_kt": 25,
+          "wind_mph": 29,
+          "wind_kmh": 46,
+          "pressure_mb": 0,
+          "classification": "TD",
+          "classification_label": "Tropical Depression",
+          "intensity_code": "TD",
+          "intensity_color": "#7ec8e3",
+          "datetime": "2026-12-06T12:00:00Z"
         }
       ]
     }
