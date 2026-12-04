@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:50:27Z",
+  "generated": "2026-12-04T15:00:21Z",
   "source": "JTWC — Joint Typhoon Warning Center",
   "source_url": "https://www.metoc.navy.mil/jtwc/rss/jtwc.rss",
   "api_version": "3.0",
@@ -364,60 +364,38 @@
       "number": 6,
       "year": 2026,
       "name": "Xavier",
-      "advisory_time": "2026-12-04T00:00:00Z",
+      "advisory_time": "2026-12-04T12:00:00Z",
       "is_final_warning": false,
       "current": {
         "tau": 0,
-        "lat": -10.7,
-        "lon": 174.0,
-        "wind_kt": 45,
-        "wind_mph": 52,
-        "wind_kmh": 83,
+        "lat": -11.2,
+        "lon": 171.5,
+        "wind_kt": 40,
+        "wind_mph": 46,
+        "wind_kmh": 74,
         "pressure_mb": 0,
         "classification": "TS",
         "classification_label": "Tropical Storm",
         "intensity_code": "TS",
         "intensity_color": "#00d4ff",
-        "datetime": "2026-12-04T00:00:00Z",
+        "datetime": "2026-12-04T12:00:00Z",
         "wind_radii_nm": {
           "034": {
-            "NE": 25,
-            "SE": 75,
-            "SW": 55,
-            "NW": 30
+            "NE": 0,
+            "SE": 70,
+            "SW": 60,
+            "NW": 0
           }
         }
       },
       "forecast": [
         {
           "tau": 0,
-          "lat": -10.7,
-          "lon": 174.0,
-          "wind_kt": 45,
-          "wind_mph": 52,
-          "wind_kmh": 83,
-          "pressure_mb": 0,
-          "classification": "TS",
-          "classification_label": "Tropical Storm",
-          "intensity_code": "TS",
-          "intensity_color": "#00d4ff",
-          "datetime": "2026-12-04T00:00:00Z",
-          "wind_radii_nm": {
-            "034": {
-              "NE": 25,
-              "SE": 75,
-              "SW": 55,
-              "NW": 30
-            }
-          }
-        },
-        {
-          "tau": 12,
           "lat": -11.2,
-          "lon": 172.3,
-          "wind_kt": 45,
-          "wind_mph": 52,
-          "wind_kmh": 83,
+          "lon": 171.5,
+          "wind_kt": 40,
+          "wind_mph": 46,
+          "wind_kmh": 74,
           "pressure_mb": 0,
           "classification": "TS",
           "classification_label": "Tropical Storm",
@@ -426,17 +404,17 @@
           "datetime": "2026-12-04T12:00:00Z",
           "wind_radii_nm": {
             "034": {
-              "NE": 10,
-              "SE": 60,
-              "SW": 40,
-              "NW": 10
+              "NE": 0,
+              "SE": 70,
+              "SW": 60,
+              "NW": 0
             }
           }
         },
         {
-          "tau": 24,
+          "tau": 12,
           "lat": -11.4,
-          "lon": 170.6,
+          "lon": 169.8,
           "wind_kt": 40,
           "wind_mph": 46,
           "wind_kmh": 74,
@@ -448,20 +426,20 @@
           "datetime": "2026-12-05T00:00:00Z",
           "wind_radii_nm": {
             "034": {
-              "NE": 10,
-              "SE": 70,
-              "SW": 30,
-              "NW": 10
+              "NE": 0,
+              "SE": 60,
+              "SW": 45,
+              "NW": 0
             }
           }
         },
         {
-          "tau": 36,
+          "tau": 24,
           "lat": -11.6,
-          "lon": 169.2,
-          "wind_kt": 40,
-          "wind_mph": 46,
-          "wind_kmh": 74,
+          "lon": 168.1,
+          "wind_kt": 35,
+          "wind_mph": 40,
+          "wind_kmh": 65,
           "pressure_mb": 0,
           "classification": "TS",
           "classification_label": "Tropical Storm",
@@ -470,17 +448,17 @@
           "datetime": "2026-12-05T12:00:00Z",
           "wind_radii_nm": {
             "034": {
-              "NE": 10,
-              "SE": 70,
-              "SW": 30,
-              "NW": 20
+              "NE": 0,
+              "SE": 60,
+              "SW": 50,
+              "NW": 0
             }
           }
         },
         {
-          "tau": 48,
+          "tau": 36,
           "lat": -11.8,
-          "lon": 167.9,
+          "lon": 166.7,
           "wind_kt": 35,
           "wind_mph": 40,
           "wind_kmh": 65,
@@ -493,16 +471,16 @@
           "wind_radii_nm": {
             "034": {
               "NE": 0,
-              "SE": 60,
-              "SW": 50,
+              "SE": 65,
+              "SW": 60,
               "NW": 0
             }
           }
         },
         {
-          "tau": 60,
+          "tau": 48,
           "lat": -12.0,
-          "lon": 166.7,
+          "lon": 165.5,
           "wind_kt": 30,
           "wind_mph": 35,
           "wind_kmh": 56,
