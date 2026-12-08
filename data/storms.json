@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T07:10:16Z",
+  "generated": "2026-12-08T07:20:18Z",
   "source": "JTWC — Joint Typhoon Warning Center",
   "source_url": "https://www.metoc.navy.mil/jtwc/rss/jtwc.rss",
   "api_version": "3.0",
@@ -12,12 +12,12 @@
       "number": 5,
       "year": 2026,
       "name": "Bertrand",
-      "advisory_time": "2026-12-07T18:00:00Z",
+      "advisory_time": "2026-12-08T06:00:00Z",
       "is_final_warning": false,
       "current": {
         "tau": 0,
-        "lat": -5.5,
-        "lon": 82.8,
+        "lat": -6.5,
+        "lon": 81.2,
         "wind_kt": 120,
         "wind_mph": 138,
         "wind_kmh": 222,
@@ -26,7 +26,7 @@
         "classification_label": "Typhoon (Category 4)",
         "intensity_code": "TY4",
         "intensity_color": "#ff3a3a",
-        "datetime": "2026-12-07T18:00:00Z",
+        "datetime": "2026-12-08T06:00:00Z",
         "wind_radii_nm": {
           "064": {
             "NE": 20,
@@ -51,8 +51,8 @@
       "forecast": [
         {
           "tau": 0,
-          "lat": -5.5,
-          "lon": 82.8,
+          "lat": -6.5,
+          "lon": 81.2,
           "wind_kt": 120,
           "wind_mph": 138,
           "wind_kmh": 222,
@@ -61,7 +61,7 @@
           "classification_label": "Typhoon (Category 4)",
           "intensity_code": "TY4",
           "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-07T18:00:00Z",
+          "datetime": "2026-12-08T06:00:00Z",
           "wind_radii_nm": {
             "064": {
               "NE": 20,
@@ -85,8 +85,8 @@
         },
         {
           "tau": 12,
-          "lat": -6.1,
-          "lon": 82.1,
+          "lat": -7.0,
+          "lon": 80.2,
           "wind_kt": 120,
           "wind_mph": 138,
           "wind_kmh": 222,
@@ -95,17 +95,17 @@
           "classification_label": "Typhoon (Category 4)",
           "intensity_code": "TY4",
           "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-08T06:00:00Z",
+          "datetime": "2026-12-08T18:00:00Z",
           "wind_radii_nm": {
             "064": {
               "NE": 20,
-              "SE": 20,
+              "SE": 25,
               "SW": 20,
-              "NW": 15
+              "NW": 20
             },
             "050": {
               "NE": 40,
-              "SE": 50,
+              "SE": 40,
               "SW": 40,
               "NW": 40
             },
@@ -119,28 +119,28 @@
         },
         {
           "tau": 24,
-          "lat": -6.9,
-          "lon": 81.2,
-          "wind_kt": 120,
-          "wind_mph": 138,
-          "wind_kmh": 222,
+          "lat": -7.6,
+          "lon": 79.6,
+          "wind_kt": 115,
+          "wind_mph": 132,
+          "wind_kmh": 213,
           "pressure_mb": 0,
           "classification": "TY",
           "classification_label": "Typhoon (Category 4)",
           "intensity_code": "TY4",
           "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-08T18:00:00Z",
+          "datetime": "2026-12-09T06:00:00Z",
           "wind_radii_nm": {
             "064": {
-              "NE": 25,
+              "NE": 20,
               "SE": 30,
-              "SW": 25,
-              "NW": 20
+              "SW": 30,
+              "NW": 30
             },
             "050": {
-              "NE": 50,
+              "NE": 40,
               "SE": 50,
-              "SW": 50,
+              "SW": 40,
               "NW": 40
             },
             "034": {
@@ -153,110 +153,76 @@
         },
         {
           "tau": 36,
-          "lat": -7.4,
-          "lon": 80.6,
-          "wind_kt": 115,
-          "wind_mph": 132,
-          "wind_kmh": 213,
+          "lat": -8.2,
+          "lon": 78.9,
+          "wind_kt": 110,
+          "wind_mph": 127,
+          "wind_kmh": 204,
           "pressure_mb": 0,
           "classification": "TY",
-          "classification_label": "Typhoon (Category 4)",
-          "intensity_code": "TY4",
-          "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-09T06:00:00Z",
+          "classification_label": "Typhoon (Category 3)",
+          "intensity_code": "TY3",
+          "intensity_color": "#ff8c00",
+          "datetime": "2026-12-09T18:00:00Z",
           "wind_radii_nm": {
             "064": {
-              "NE": 25,
-              "SE": 25,
-              "SW": 25,
-              "NW": 20
+              "NE": 20,
+              "SE": 30,
+              "SW": 30,
+              "NW": 30
             },
             "050": {
-              "NE": 60,
-              "SE": 60,
-              "SW": 60,
-              "NW": 50
+              "NE": 30,
+              "SE": 50,
+              "SW": 40,
+              "NW": 40
             },
             "034": {
-              "NE": 100,
-              "SE": 110,
-              "SW": 110,
-              "NW": 90
+              "NE": 80,
+              "SE": 100,
+              "SW": 90,
+              "NW": 80
             }
           }
         },
         {
           "tau": 48,
-          "lat": -8.0,
-          "lon": 79.9,
-          "wind_kt": 115,
-          "wind_mph": 132,
-          "wind_kmh": 213,
+          "lat": -8.8,
+          "lon": 78.0,
+          "wind_kt": 110,
+          "wind_mph": 127,
+          "wind_kmh": 204,
           "pressure_mb": 0,
           "classification": "TY",
-          "classification_label": "Typhoon (Category 4)",
-          "intensity_code": "TY4",
-          "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-09T18:00:00Z",
+          "classification_label": "Typhoon (Category 3)",
+          "intensity_code": "TY3",
+          "intensity_color": "#ff8c00",
+          "datetime": "2026-12-10T06:00:00Z",
           "wind_radii_nm": {
             "064": {
-              "NE": 30,
+              "NE": 20,
               "SE": 30,
               "SW": 30,
-              "NW": 25
+              "NW": 20
             },
             "050": {
-              "NE": 60,
-              "SE": 60,
-              "SW": 60,
-              "NW": 50
+              "NE": 30,
+              "SE": 50,
+              "SW": 40,
+              "NW": 40
             },
             "034": {
-              "NE": 110,
-              "SE": 120,
-              "SW": 120,
-              "NW": 100
+              "NE": 80,
+              "SE": 100,
+              "SW": 90,
+              "NW": 80
             }
           }
         },
         {
           "tau": 60,
-          "lat": -8.5,
-          "lon": 78.9,
-          "wind_kt": 115,
-          "wind_mph": 132,
-          "wind_kmh": 213,
-          "pressure_mb": 0,
-          "classification": "TY",
-          "classification_label": "Typhoon (Category 4)",
-          "intensity_code": "TY4",
-          "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-10T06:00:00Z",
-          "wind_radii_nm": {
-            "064": {
-              "NE": 30,
-              "SE": 35,
-              "SW": 35,
-              "NW": 20
-            },
-            "050": {
-              "NE": 60,
-              "SE": 70,
-              "SW": 70,
-              "NW": 60
-            },
-            "034": {
-              "NE": 120,
-              "SE": 130,
-              "SW": 130,
-              "NW": 100
-            }
-          }
-        },
-        {
-          "tau": 72,
-          "lat": -9.1,
-          "lon": 77.9,
+          "lat": -9.4,
+          "lon": 76.9,
           "wind_kt": 115,
           "wind_mph": 132,
           "wind_kmh": 213,
@@ -268,90 +234,124 @@
           "datetime": "2026-12-10T18:00:00Z",
           "wind_radii_nm": {
             "064": {
-              "NE": 30,
-              "SE": 40,
-              "SW": 40,
-              "NW": 25
+              "NE": 20,
+              "SE": 30,
+              "SW": 30,
+              "NW": 30
             },
             "050": {
-              "NE": 70,
-              "SE": 80,
-              "SW": 80,
-              "NW": 60
+              "NE": 40,
+              "SE": 50,
+              "SW": 50,
+              "NW": 40
             },
             "034": {
-              "NE": 130,
-              "SE": 150,
-              "SW": 140,
-              "NW": 100
+              "NE": 90,
+              "SE": 110,
+              "SW": 90,
+              "NW": 80
+            }
+          }
+        },
+        {
+          "tau": 72,
+          "lat": -10.2,
+          "lon": 75.6,
+          "wind_kt": 120,
+          "wind_mph": 138,
+          "wind_kmh": 222,
+          "pressure_mb": 0,
+          "classification": "TY",
+          "classification_label": "Typhoon (Category 4)",
+          "intensity_code": "TY4",
+          "intensity_color": "#ff3a3a",
+          "datetime": "2026-12-11T06:00:00Z",
+          "wind_radii_nm": {
+            "064": {
+              "NE": 30,
+              "SE": 30,
+              "SW": 30,
+              "NW": 30
+            },
+            "050": {
+              "NE": 40,
+              "SE": 50,
+              "SW": 50,
+              "NW": 40
+            },
+            "034": {
+              "NE": 100,
+              "SE": 120,
+              "SW": 100,
+              "NW": 80
             }
           }
         },
         {
           "tau": 96,
-          "lat": -10.8,
-          "lon": 75.0,
-          "wind_kt": 125,
-          "wind_mph": 144,
-          "wind_kmh": 232,
+          "lat": -12.3,
+          "lon": 72.5,
+          "wind_kt": 120,
+          "wind_mph": 138,
+          "wind_kmh": 222,
           "pressure_mb": 0,
           "classification": "TY",
           "classification_label": "Typhoon (Category 4)",
           "intensity_code": "TY4",
           "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-11T18:00:00Z",
+          "datetime": "2026-12-12T06:00:00Z",
           "wind_radii_nm": {
             "064": {
               "NE": 30,
-              "SE": 40,
-              "SW": 40,
-              "NW": 25
+              "SE": 30,
+              "SW": 30,
+              "NW": 30
             },
             "050": {
-              "NE": 70,
-              "SE": 80,
-              "SW": 80,
-              "NW": 60
+              "NE": 50,
+              "SE": 60,
+              "SW": 60,
+              "NW": 50
             },
             "034": {
-              "NE": 130,
-              "SE": 150,
-              "SW": 140,
-              "NW": 100
+              "NE": 100,
+              "SE": 120,
+              "SW": 110,
+              "NW": 80
             }
           }
         },
         {
           "tau": 120,
-          "lat": -12.8,
-          "lon": 71.7,
-          "wind_kt": 125,
-          "wind_mph": 144,
-          "wind_kmh": 232,
+          "lat": -14.2,
+          "lon": 69.2,
+          "wind_kt": 120,
+          "wind_mph": 138,
+          "wind_kmh": 222,
           "pressure_mb": 0,
           "classification": "TY",
           "classification_label": "Typhoon (Category 4)",
           "intensity_code": "TY4",
           "intensity_color": "#ff3a3a",
-          "datetime": "2026-12-12T18:00:00Z",
+          "datetime": "2026-12-13T06:00:00Z",
           "wind_radii_nm": {
             "064": {
               "NE": 30,
-              "SE": 40,
-              "SW": 40,
-              "NW": 25
+              "SE": 50,
+              "SW": 50,
+              "NW": 30
             },
             "050": {
-              "NE": 70,
-              "SE": 80,
-              "SW": 80,
-              "NW": 60
+              "NE": 50,
+              "SE": 70,
+              "SW": 60,
+              "NW": 50
             },
             "034": {
-              "NE": 130,
-              "SE": 150,
-              "SW": 140,
-              "NW": 100
+              "NE": 110,
+              "SE": 130,
+              "SW": 130,
+              "NW": 90
             }
           }
         }
